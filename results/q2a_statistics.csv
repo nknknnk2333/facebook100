@@ -1,0 +1,4 @@
+network,nodes (LCC),edges,mean degree,median degree,max degree,global clustering (transitivity),mean local clustering,edge density,ER clustering (= density)
+Caltech,762,16651,43.7,37.0,248,0.2913,0.4091,0.05743,0.05743
+MIT,6402,251230,78.48,56.0,708,0.1803,0.2724,0.01226,0.01226
+Johns Hopkins,5157,186572,72.36,54.0,886,0.1932,0.269,0.01403,0.01403
